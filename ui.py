@@ -95,3 +95,4 @@ class RandomAnimationUI(QWidget):
                              self.spin_step.value(), 
                              values)
     #-------------------------------------------------
+# correction
