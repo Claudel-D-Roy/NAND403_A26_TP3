@@ -66,4 +66,4 @@ class RandomAnimationAnim():
         for frame, value in zip(self.frames, random_values): # zip = associe chaque fram a sa valeur, ex frame 0 avec valeur 1, frame 20 avec valeur 2, etc.. 
             cmds.setKeyframe(obj, attribute=attribute, time=frame, value=value)   # Crée la clé
 #-------------------------------------------------
-                
+# correction
